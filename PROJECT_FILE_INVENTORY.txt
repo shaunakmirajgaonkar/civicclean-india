@@ -1,0 +1,24 @@
+CivicClean India — GitHub-ready file inventory
+
+.env.example
+.gitignore
+ACKNOWLEDGMENTS.md
+CHANGELOG.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+LICENSE
+PRODUCTION_HARDENING.md
+README.md
+SECURITY.md
+app.py
+data/uploads/.gitkeep
+requirements.txt
+run instructions.md
+sample_inspection_images/01_bright_clean_test.jpg
+sample_inspection_images/02_dark_low_light_test.jpg
+sample_inspection_images/03_overexposed_test.jpg
+sample_inspection_images/04_clutter_high_edges_test.jpg
+sample_inspection_images/05_warm_color_regions_test.jpg
+sample_inspection_images/06_balanced_control_test.jpg
+sample_inspection_images/README.md
+self_test.py
